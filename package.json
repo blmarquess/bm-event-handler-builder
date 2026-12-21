@@ -1,6 +1,6 @@
 {
   "name": "bm-ev-handler-builder",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "description": "lib of build a handler of events by holes",
   "main": "dist/main.js",
   "types": "dist/main.d.ts",
