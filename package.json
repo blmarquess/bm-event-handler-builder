@@ -24,7 +24,7 @@
     "marques"
   ],
   "publishConfig": {
-  "registry": "https://npm.pkg.github.com"
+    "registry": "https://npm.pkg.github.com"
   },
   "license": "MIT",
   "scripts": {
@@ -61,7 +61,7 @@
     "prettier": "^2.8.3",
     "ts-jest": "^29.0.5",
     "ts-node": "latest",
-    "typescript": "^4.9"
+    "typescript": "^5.9.3"
   },
   "files": [
     "dist/**/*"
